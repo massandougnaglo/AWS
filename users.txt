@@ -1,0 +1,6 @@
+cherri.se,cloudAdmin,ChangeMe123!
+dabo.xu,DBA-Admin,ChangeMe123!
+jovi.ju,LinuxGroup,ChangeMe123!
+jany.klu,Network-Amin,ChangeMe123!
+kamer.kou,System-Admi,ChangeMe123!
+
